@@ -30,12 +30,6 @@ __attribute__((noinline)) u32 FindPowerFunction(u32 nid)
 	return FindProc("scePower_Service", "scePower_driver", nid);
 }
 
-void sctrlHENSetSpeed(int cpu,int bus)
-{	
-	scePowerSetClockFrequency_k = (void *)FindPowerFunction(0x545A7F3C);
-	scePowerSetClockFrequency_k( cpu, cpu ,bus);
-}
-
 static int scePowerGetPllClockFrequencyIntFaked(void)
 {
 
@@ -111,7 +105,7 @@ static PowerFuncRedir g_power_func_redir[] = {
 	{ 0x9BADB3EB, scePowerGetBusClockFrequencyFloatFaked },
 };
 
-void SetSpeed(int cpu, int bus)
+void sctrlHENSetSpeed(int cpu, int bus)
 {
 	if(cpu==20 || cpu==75 || cpu==100 || cpu==133 || cpu==166 || cpu==200 || cpu==222 || cpu==266 || cpu==300 || cpu==333)
 	{

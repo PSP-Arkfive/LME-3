@@ -44,6 +44,6 @@ void vctrlVSHGetSpeed(int *cpu, int *bus )
 void vctrlVSHSetRecovery()
 {
 //	int k1 = pspSdkSetK1(0);
-	sctrlSESetBootConfFileIndex(MODE_RECOVERY);
+	sctrlSESetBootConfFileIndex(BOOT_MODE_RECOVERY);
 //	pspSdkSetK1(k1);
 }

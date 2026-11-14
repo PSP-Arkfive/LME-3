@@ -239,7 +239,7 @@ int sceBootLfatReadPatched(void *buff, int max_size)
 				break;
 		}
 
-		if (boot_index == MODE_RECOVERY)
+		if (boot_index == BOOT_MODE_RECOVERY)
 		{
 			ret = btcnf_patch(buff, ret, module_recovery, 0, 0);
 		}

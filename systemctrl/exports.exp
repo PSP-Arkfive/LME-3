@@ -149,7 +149,6 @@ PSP_EXPORT_FUNC_HASH(isofs_close)
 PSP_EXPORT_FUNC_HASH(isofs_lseek)
 PSP_EXPORT_FUNC_HASH(isofs_getstat)
 PSP_EXPORT_FUNC_HASH(isofs_fastinit)
-PSP_EXPORT_FUNC_HASH(SetSpeed)
 PSP_EXPORT_FUNC_NID(sctrlSEApplyConfig , 0x2F157BAF)
 
 # nid
