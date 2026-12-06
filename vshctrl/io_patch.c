@@ -846,7 +846,7 @@ void IoPatches(void)
 	int i;
 	for(i = 0; i < (sizeof(io_patch_list) / sizeof(IoFileMgr_patch_list)); i++)
 	{
-		PatchSyscall((void*)(text_addr + io_patch_list[i].offset), io_patch_list[i].func);
+		PatchSyscall(text_addr + io_patch_list[i].offset, io_patch_list[i].func);
 	}
 /*
 	PatchSyscall(text_addr + io_patch_list.Io_dopen_offset, sceIoDopenPatched);

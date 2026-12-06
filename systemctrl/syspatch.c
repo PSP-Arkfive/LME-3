@@ -740,7 +740,7 @@ int sceKernelApplyPspRelSectionPatched(void *buffer)
 				&& sceKernelBootFrom() == PSP_BOOT_DISC
 				&& sceKernelInitApitype() != 0x121)
 			{
-				SetSpeed(config.umdisocpuspeed, config.umdisobusspeed);
+				sctrlHENSetSpeed(config.umdisocpuspeed, config.umdisobusspeed);
 			}
 
 			int msconfig = config.fastms;
